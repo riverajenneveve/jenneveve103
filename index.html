@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Futuristic Website</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: black;
+        color: white;
+        overflow-x: hidden;
+    }
+
+    /* Animated gradient background */
+    body::before {
+        content: "";
+        position: fixed;
+        width: 200%;
+        height: 200%;
+        background: linear-gradient(45deg, #00f7ff, #ff00ff, #00ff9d);
+        animation: moveBg 10s linear infinite;
+        z-index: -1;
+        opacity: 0.2;
+    }
+
+    @keyframes moveBg {
+        0% { transform: translate(0,0); }
+        50% { transform: translate(-25%, -25%); }
+        100% { transform: translate(0,0); }
+    }
+
+    header {
+        text-align: center;
+        padding: 50px;
+        font-size: 2.5em;
+        letter-spacing: 3px;
+        text-shadow: 0 0 15px #00f7ff;
+    }
+
+    .container {
+        padding: 30px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    .card {
+        background: rgba(0,0,0,0.7);
+        border: 1px solid #00f7ff;
+        border-radius: 15px;
+        padding: 20px;
+        margin: 20px 0;
+        box-shadow: 0 0 20px #00f7ff;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 30px #ff00ff;
+    }
+
+    h2 {
+        color: #00f7ff;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    li {
+        padding: 10px;
+        border-bottom: 1px solid #00f7ff;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        opacity: 0.7;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    MY FUTURISTIC PROFILE 🚀
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>👤 About Me</h2>
+        <p>Hello! I'm <b>jenneveve rivera</b>. I am a student who loves technology, coding, and creativity. I enjoy building websites and exploring new ideas in the digital world.</p>
+    </div>
+
+    <div class="card">
+        <h2>🎯 My Hobbies</h2>
+        <ul>
+            <li>💻 Coding & Web Development</li>
+            <li>🎮 Playing Games</li>
+            <li>🎵 Listening to Music</li>
+            <li>📚 Learning New Tech Skills</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>📬 Contact</h2>
+        <p>Email: jenneveve.rivera@email.com</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 My Futuristic Website
+</footer>
+
+</body>
+</html>
